@@ -38,7 +38,7 @@ jobs:
       fail-fast: false
       matrix:
         version:
-          - 10.0.1 # renovate: datasource=docker depName=splunk/splunk
+          - 10.9.0 # renovate: datasource=docker depName=splunk/splunk
           - 9.3.0  # renovate: datasource=docker depName=splunk/splunk
     env:
       SPLUNK_HOST: https://localhost:8089
